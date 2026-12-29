@@ -2,14 +2,15 @@
 
 /* La cabecera: lo que te pasa entra por la ranura y sale el resumen */
 main>section.abre{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:48px clamp(44px,6vw,112px);align-items:start;padding:calc(72px + clamp(30px,4vw,60px)) var(--lado) clamp(60px,6vw,96px);background:radial-gradient(ellipse 52% 62% at 76% 34%,var(--foco),transparent 72%),var(--pared)}
-.miga ol{list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;margin:0 0 22px;padding:0;color:var(--suave);font-size:.98rem}
+.miga ol{list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;margin:0 0 22px;padding:0;color:#e0d9f3;font-size:.98rem}
+[data-theme=light] .miga ol,[data-theme=light] .abre__firma{color:var(--suave)}
 .miga li+li::before{content:"/";margin:0 .6em;opacity:.7}
 .miga a{display:inline-block;padding:4px 0}
 .abre h1{font-size:clamp(min(2.25rem,9.8vw),3.9vw,3.9rem);line-height:1.03;text-wrap:balance}
 .abre__intro{margin-top:24px;max-width:36em}
 .abre__intro p{font-size:clamp(1.12rem,1.35vw,1.28rem);line-height:1.5;text-wrap:pretty}
 .abre__intro p+p{margin-top:.8em}
-.abre__firma{margin-top:20px;color:var(--suave);font-size:.98rem}
+.abre__firma{margin-top:20px;color:#e0d9f3;font-size:.98rem}
 .abre .botones{margin-top:30px}
 
 .abre__maquina{container-type:inline-size;max-width:680px;width:100%;justify-self:end}
