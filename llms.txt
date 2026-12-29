@@ -30,6 +30,16 @@
 
 Laravel, Symfony, Angular, React, Python, Node.js, Java Spring Boot, WordPress, MySQL y Oracle.
 
+## Páginas
+
+- [Software a medida para empresas](https://jagcweb.es/software-a-medida/): Programas de gestión hechos a cómo trabaja tu empresa: clientes, presupuestos, facturas y personal en un solo sitio. Con presupuesto por escrito.
+- [Automatización de procesos para empresas](https://jagcweb.es/automatizacion-de-procesos/): Deja de copiar datos de un sitio a otro. Ejemplos de tareas que se pueden automatizar, cuándo compensa y una cuenta de las horas que se te van al año.
+- [Tienda online con WordPress y WooCommerce](https://jagcweb.es/tienda-online-woocommerce/): Webs y tiendas online con WordPress y WooCommerce. Los precios, las fotos y los textos los cambias tú. Qué lleva, qué pide la ley y en qué gana a Shopify.
+- [Programador freelance por horas](https://jagcweb.es/programador-freelance-por-horas/): Programador con más de cinco años en banca, consultoras y empresa. Me sumo a tu equipo por horas o a media jornada, en remoto para toda España.
+- [Cuánto cuesta un software a medida](https://jagcweb.es/guias/cuanto-cuesta-un-software-a-medida/): De unos 5.000 € a más de 100.000 €, según lo que tenga que hacer. Precios publicados con sus fuentes, qué hace que suba y cómo pagar menos por lo mismo.
+- [Automatizar un Excel o cambiarlo por un programa](https://jagcweb.es/guias/automatizar-excel/): Cuándo basta con Power Query o una macro, cuándo el Excel se ha quedado corto y cómo pasar los datos a un programa sin parar la empresa.
+- [Verifactu será obligatorio el 6 de octubre de 2028](https://jagcweb.es/guias/verifactu-obligatorio/): El Real Decreto-ley 43/2026 ha retrasado Verifactu al 6 de octubre de 2028 para empresas y autónomos. A quién obliga, qué pasa con Excel y qué hacer ahora.
+
 ## Contacto
 
 - Web: https://jagcweb.es/
