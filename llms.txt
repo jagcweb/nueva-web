@@ -1,0 +1,38 @@
+# jagcweb, José Antonio García Carmona
+
+> Programador freelance en Madrid. Hace programas de gestión, automatizaciones, webs, tiendas online y aplicaciones a medida para empresas de toda España, en remoto. El cliente habla siempre con quien lo programa y recibe un presupuesto por escrito.
+
+## Qué hace
+
+- Programas de gestión a medida: clientes, presupuestos, facturas y personal en un mismo sitio.
+- Automatización de tareas: informes que se hacen solos, importación de Excel, avisos y programas conectados entre sí.
+- Webs y tiendas online con WordPress y WooCommerce.
+- Aplicaciones desde cero.
+- Refuerzo para agencias y consultoras, por horas o a media jornada.
+
+## Cómo trabaja
+
+1. Una llamada corta, sin compromiso.
+2. Presupuesto por escrito: qué se hace, cuándo está y cuánto cuesta.
+3. Avances que se pueden probar cada semana.
+4. Puesta en marcha, y sigue disponible después.
+
+## Trabajos
+
+- [Koodice](https://koodice.com): clientes, presupuestos, agenda y facturas con Verifactu en un mismo programa.
+- [Kooclock](https://kooclock.com): control horario desde el móvil, el ordenador o WhatsApp.
+- [Koomparador](https://koomparador.com): lee una factura de luz o gas y dice qué tarifa sale más barata.
+- [Koolaborador](https://koolaborador.com): herramienta de trabajo para comerciales de luz, fibra, alarmas y seguros.
+- [Kooperador](https://kooperador.es): web de la empresa y panel interno de gestión.
+- [Edutalent](https://edutalent.es): recursos humanos y bolsa de empleo para colegios y docentes.
+
+## Tecnologías
+
+Laravel, Symfony, Angular, React, Python, Node.js, Java Spring Boot, WordPress, MySQL y Oracle.
+
+## Contacto
+
+- Web: https://jagcweb.es/
+- Correo: hola@jagcweb.es
+- WhatsApp y teléfono: +34 666 225 457
+- LinkedIn: https://www.linkedin.com/in/jagcweb/
